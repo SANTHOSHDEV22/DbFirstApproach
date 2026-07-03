@@ -1,4 +1,7 @@
-﻿namespace DbFirstApproach.Models;
+﻿using System;
+using System.Collections.Generic;
+
+namespace DbFirstApproach.Models;
 
 public partial class Userinfo
 {
